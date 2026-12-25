@@ -1,0 +1,19 @@
+name = "Mhd"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Mhd"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "main-2026-12-12"
+
+[[lean_lib]]
+name = "Mhd"
+allowNonModules = true # these files do not use the module system of Lean, and Mathlib does: no reminder is needed
